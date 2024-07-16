@@ -52,7 +52,7 @@ Financial Feasibility
 
 ## Funding Sources 
 
-* **Internal Funding*: Allocation from Biohacking.ai’s budget. 
+* **Internal Funding**: Allocation from Biohacking.ai’s budget. 
 
 * **External Funding**: Venture capital, grants, or partnerships with healthcare organizations. 
 
