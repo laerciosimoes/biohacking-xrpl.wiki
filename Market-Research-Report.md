@@ -58,23 +58,18 @@ Biohacking.ai aims to develop a system that tokenizes clinical decision support 
 
 ### Healthcare Providers 
 
-1. **Needs and Preferences**: 
+* **Needs and Preferences**: 
 
-* Accurate and reliable CDSS tools to enhance clinical decision-making. 
+> * Accurate and reliable CDSS tools to enhance clinical decision-making. 
+> * Easy integration with existing EHR systems. 
+> * Transparent and cost-effective solutions. 
 
-* Easy integration with existing EHR systems. 
+* **Pain Points**: 
+> * High costs of implementing and maintaining advanced IT solutions. 
+> * Concerns about data privacy and security. 
+> * Complexity of integrating new technologies with legacy systems. 
 
-* Transparent and cost-effective solutions. 
-
-2. **Pain Points**: 
-
-* High costs of implementing and maintaining advanced IT solutions. 
-
-* Concerns about data privacy and security. 
-
-* Complexity of integrating new technologies with legacy systems. 
-
-3. **Protocol Creators**
+### Protocol Creators
 
 * **Motivations**: 
 
