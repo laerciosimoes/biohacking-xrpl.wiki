@@ -10,7 +10,8 @@ Biohacking.ai is developing an NFT-based system for clinical decision support (C
    - **Influence:** High - Provides funding, strategic direction, and decision-making authority.
    - **Impact:** High - Project success directly affects the organization’s strategic initiatives and financial health.
 2. **Project Manager**
-   - **Role:** [Name]
+   - **Role:** Laercio Simoes
+
    - **Interest:** Successful project execution, meeting timelines, budget, and objectives.
    - **Influence:** High - Oversees project activities, coordinates resources, and manages stakeholder communication.
    - **Impact:** High - Directly responsible for project success.
