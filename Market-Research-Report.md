@@ -66,7 +66,7 @@ Biohacking.ai aims to develop a system that tokenizes clinical decision support 
 
 * Transparent and cost-effective solutions. 
 
-1. **Pain Points**: 
+2. **Pain Points**: 
 
 * High costs of implementing and maintaining advanced IT solutions. 
 
@@ -74,7 +74,7 @@ Biohacking.ai aims to develop a system that tokenizes clinical decision support 
 
 * Complexity of integrating new technologies with legacy systems. 
 
-1. **Protocol Creators**
+3. **Protocol Creators**
 
 * **Motivations**: 
 
