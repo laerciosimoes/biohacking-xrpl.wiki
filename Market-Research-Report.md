@@ -86,66 +86,66 @@ Biohacking.ai aims to develop a system that tokenizes clinical decision support 
 
 * **Challenges**: 
 
-*` Navigating complex regulatory requirements. `
+> * Navigating complex regulatory requirements. 
 
-`* Ensuring interoperability with various healthcare systems. `
+> * Ensuring interoperability with various healthcare systems. 
 
-`* Balancing the development costs with potential financial returns. `
+> * Balancing the development costs with potential financial returns. 
 
 ## SWOT Analysis 
 
-Strengths 
+### Strengths 
 
-Innovative Technology: Leveraging blockchain and NFTs for secure and transparent transactions. 
+* **Innovative Technology**: Leveraging blockchain and NFTs for secure and transparent transactions. 
 
-Market Growth: High growth potential in the healthcare IT and blockchain markets. 
+* **Market Growth**: High growth potential in the healthcare IT and blockchain markets. 
 
-Incentivization: Financial incentives for protocol creators to drive innovation. 
+* **Incentivization**: Financial incentives for protocol creators to drive innovation. 
 
-Weaknesses 
+### Weaknesses 
 
-High Initial Costs: Significant investment required for development and implementation. 
+* **High Initial Costs**: Significant investment required for development and implementation. 
 
-Regulatory Hurdles: Navigating complex healthcare regulations and compliance requirements. 
+* **Regulatory Hurdles**: Navigating complex healthcare regulations and compliance requirements. 
 
-Resistance to Adoption: Potential resistance from healthcare providers unfamiliar with blockchain technology. 
+* **Resistance to Adoption**: Potential resistance from healthcare providers unfamiliar with blockchain technology. 
 
-Opportunities 
+### Opportunities 
 
-Growing Demand: Increasing demand for efficient and reliable CDSS solutions. 
+* **Growing Demand**: Increasing demand for efficient and reliable CDSS solutions. 
 
-Strategic Partnerships: Opportunities for partnerships with healthcare providers, research institutions, and technology companies. 
+* **Strategic Partnerships**: Opportunities for partnerships with healthcare providers, research institutions, and technology companies. 
 
-Market Expansion: Potential to expand into new markets and regions. 
+* **Market Expansion**: Potential to expand into new markets and regions. 
 
-Threats 
+### Threats 
 
-Competition: Strong competition from established healthcare IT providers. 
+* **Competition**: Strong competition from established healthcare IT providers. 
 
-Regulatory Changes: Potential changes in healthcare regulations that could impact the use of blockchain technology. 
+* **Regulatory Changes**: Potential changes in healthcare regulations that could impact the use of blockchain technology. 
 
-Technological Challenges: Rapid technological advancements requiring continuous updates and improvements. 
+* **Technological Challenges**: Rapid technological advancements requiring continuous updates and improvements. 
 
-Key Findings and Implications 
+### Key Findings and Implications 
 
-Positive Market Outlook: The healthcare IT, blockchain in healthcare, and CDSS markets are all expected to grow significantly, indicating strong potential demand for the proposed solution. 
+* **Positive Market Outlook**: The healthcare IT, blockchain in healthcare, and CDSS markets are all expected to grow significantly, indicating strong potential demand for the proposed solution. 
 
-High Potential for Adoption: The unique value proposition of combining blockchain and NFTs with CDSS can attract both healthcare providers and protocol creators. 
+* **High Potential for Adoption**: The unique value proposition of combining blockchain and NFTs with CDSS can attract both healthcare providers and protocol creators. 
 
-Need for Strategic Focus: Emphasize security, regulatory compliance, and user experience to overcome potential adoption barriers. 
+* **Need for Strategic** Focus: Emphasize security, regulatory compliance, and user experience to overcome potential adoption barriers. 
 
-Investment Justification: The strong market growth and unique offering provide a solid case for investment in the development of the NFT-based CDS protocol payment system. 
+* **Investment Justification**: The strong market growth and unique offering provide a solid case for investment in the development of the NFT-based CDS protocol payment system. 
 
-Recommendations 
+### Recommendations 
 
-Proceed with Development: The positive market outlook and high potential for adoption justify proceeding with the project. 
+* **Proceed with Development**: The positive market outlook and high potential for adoption justify proceeding with the project. 
 
-Focus on Security and Compliance: Prioritize robust security measures and ensure compliance with healthcare regulations. 
+* **Focus on Security and Compliance**: Prioritize robust security measures and ensure compliance with healthcare regulations. 
 
-Engage Stakeholders Early: Engage healthcare providers and protocol creators early in the development process to gather feedback and build support. 
+* **Engage Stakeholders Early**: Engage healthcare providers and protocol creators early in the development process to gather feedback and build support. 
 
-Explore Partnerships: Seek strategic partnerships with healthcare providers, research institutions, and technology companies to enhance adoption and implementation. 
+* **Explore Partnerships**: Seek strategic partnerships with healthcare providers, research institutions, and technology companies to enhance adoption and implementation. 
 
-Implement Pilot Phase: Start with a pilot phase to test the system with a select group of users, gather feedback, and make necessary adjustments before full deployment. 
+* **Implement Pilot Phase**: Start with a pilot phase to test the system with a select group of users, gather feedback, and make necessary adjustments before full deployment. 
 
  
