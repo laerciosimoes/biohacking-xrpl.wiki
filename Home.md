@@ -1,4 +1,4 @@
-# How NFTs Can Facilitate Payments for CDS (Clinical Diagnostic Support) Protocols 
+How NFTs Can Facilitate Payments for CDS (Clinical Diagnostic Support) Protocols 
 
 ## 1. Protocol Ownership and Licensing ## 
 
