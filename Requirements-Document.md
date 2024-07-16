@@ -77,7 +77,7 @@ Biohacking.ai is developing an NFT-based system for clinical decision support (C
 
 # Technical Requirements 
 ## Technology Stack 
-* ** Blockchain Platform**
+* **Blockchain Platform**
 > * Utilize Ethereum or SUI Blockchain for minting and managing NFTs. 
 > * Implement smart contracts using Solidity. 
 * **Web Development**
